@@ -547,7 +547,7 @@ $is_mixed_bundle = has_term( array( 'sady','orto-starter','orto-majica-bokserica
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('kneeheat', $current_product_id) ): ?>
 
-                <strong>NORIKS KneeHeat</strong> je bandáž na koleno, ktorá v jednom sedení spája tri terapie: teplo do 42 °C, vzduchovú kompresiu a vibračnú masáž 60 Hz. Teplo rozširuje cievy a uľahčuje prísun krvi do hlbšieho tkaniva, rytmická kompresia vytláča nahromadenú tekutinu a vibrácie uvoľňujú stuhnutosť okolo kĺbu.<br><br>Sedenie trvá 12 minút a spúšťa sa jedným tlačidlom — bez aplikácie, bez nastavovania a bez kábla. K dispozícii sú 3 stupne tepla a 3 režimy vibrácií, takže intenzitu prispôsobíte dňu a ťažkostiam.<br><br>Bandáž má ergonomický tvar a drží nastaviteľnými pásmi; sedí na ľavé aj pravé koleno a v balení je aj predlžovací pás pre väčšie obvody. Látka na koži je mäkká a priedušná.<br><br>Prístroj sa nabíja priloženým USB-C káblom a jedno nabitie vydrží na viac sedení. K prístroju dostanete 2 roky záruku na výmenu.
+                <strong>NORIKS KneeHeat</strong> je bandáž na koleno s ohrievaním do 42 °C a vibračnou masážou 60 Hz.<br><br>Program trvá 12 minút a spúšťa sa jedným tlačidlom — bez aplikácie, bez nastavovania a bez kábla. K dispozícii sú 3 stupne tepla a 3 režimy vibrácií.<br><br>Bandáž má ergonomický tvar a drží nastaviteľnými pásmi; sedí na ľavé aj pravé koleno a v balení je aj predlžovací pás pre väčšie obvody. Látka na koži je mäkká a priedušná.<br><br>Prístroj sa nabíja priloženým USB-C káblom a jedno nabitie vydrží na viac sedení. K prístroju dostanete 2 roky záruku na výmenu.
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('red', $current_product_id) ): ?>
 
@@ -973,7 +973,6 @@ $is_mixed_bundle = has_term( array( 'sady','orto-starter','orto-majica-bokserica
         'tradesman' => array( 'noriks-tradesman.pdf', 'NORIKS Tradesman — pracovné ponožky s vankúšikom a oporou klenby' ),
         'bowl' => array( 'noriks-bowl.pdf', 'NORIKS Bowl — ortopedická miska pre psov so sklonom 15°' ),
         'cloud' => array( 'noriks-cloud.pdf', 'NORIKS Cloud — ortopedický vankúš medzi kolená' ),
-        'kneeheat' => array( 'noriks-kneeheat.pdf', 'NORIKS KneeHeat — ohrievanie, kompresia a masáž kolena' ),
         'mamafit' => array( 'noriks-mamafit.pdf', 'NORIKS MamaFit — popôrodné kompresné nohavičky 360°' ),
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — vankúš na celé telo v tvare písmena S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — fľaša na vodíkovú vodu s PEM elektrolýzou' ),
