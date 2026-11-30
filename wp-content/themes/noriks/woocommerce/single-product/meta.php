@@ -539,6 +539,10 @@ $is_mixed_bundle = has_term( array( 'sady','orto-starter','orto-majica-bokserica
 
                 <strong>NORIKS Slim</strong> sú tvarujúce nohavičky s vysokým pásom. Široký pás prechádza krížom cez brucho a pokračuje na boky a chrbát, takže kompresia je rozložená okolo celého pása, a nie stlačená do jednej línie.<br><br>Brucho je vyhladené, pás vyzerá užší a oblečenie padne rovnejšie — bez záhybov nad nohavicami a bez okraja, ktorý vidno pod šatami.<br><br>Úplet je tenký, mäkký a priedušný, s elastickými sieťovanými vsadkami a bavlnenou vložkou. Nohavičky sa nerolujú nadol a počas dňa sa nešmýkajú, takže si ich ráno oblečiete a do večera na ne zabudnete.<br><br>Dostupné sú v šiestich farbách (čierna, telová, tmavomodrá, fialová, fuchsiová a slivková) a vo veľkostiach od XS do 5XL. Veľkosť vyberajte podľa obvodu pása; ak ste medzi dvoma veľkosťami, vezmite si väčšiu.
 
+         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ): ?>
+
+                <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
+
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
 
                 <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
@@ -779,6 +783,34 @@ $is_mixed_bundle = has_term( array( 'sady','orto-starter','orto-majica-bokserica
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Ako sa odmerať:</strong> krajčírsky meter oviňte okolo najužšieho miesta trupu, kúsok nad pupkom. Meter má byť vodorovný a priliehavý, ale nie natesno.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;">Zmerajte si <strong>obvod pása</strong> (vo výške pupka) a vyberte veľkosť podľa tabuľky.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Veľkosť</th>
+                  <th style="padding:9px 8px;text-align:left;">Obvod pása</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( noriks_shapeshorts_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:12px 0 0;line-height:1.6;">Ste medzi dvoma veľkosťami? Zoberte väčšiu.</p>
+            <p style="margin:14px 0 0;line-height:1.6;">Ak vám veľkosť nesedí, máte 30 dní na vrátenie alebo výmenu.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -924,7 +956,7 @@ $is_mixed_bundle = has_term( array( 'sady','orto-starter','orto-majica-bokserica
 
 
     <!-- 3 - savjeti za pranje-->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) ) : // žiadne tipy na pranie pre pás/bunion/fisiorest/norikshers/jastuk/kidsnest ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ) ) : // žiadne tipy na pranie pre pás/bunion/fisiorest/norikshers/jastuk/kidsnest ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>
