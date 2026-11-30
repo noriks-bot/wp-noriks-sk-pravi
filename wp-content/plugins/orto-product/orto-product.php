@@ -2245,7 +2245,7 @@ function gck_render_bundle_selector() {
                     <?php endfor; ?>
                     <?php // NORIKS ShapeShorts (Dejan 30.11.2026): pod izbirnikom velikosti napis, kaj pomenijo cm (obseg boka).
                     if ( $gck_pass['group'] === null && has_term( 'orto-shapeshorts', 'product_cat', $product_id ) ) : ?>
-                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Čísla pri veľkosti (napr. 64 – 76 cm) = obvod bokov v cm.</strong> Zmerajte si boky krajčírskym metrom v najširšom mieste a vyberte veľkosť, do ktorej rozsahu vaša miera patrí. Príklad: boky 80 cm → M-L.</div>
+                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Čísla pri veľkosti = obvod bokov v cm.</strong> Zmerajte si boky v najširšom mieste a vyberte veľkosť, do ktorej rozsahu patríte. Napr. 80 cm → M-L.</div>
                     <?php endif; ?>
                     <?php endforeach; ?>
                     <?php endif; /* $gck_shgifts vs SHBOX/normal render */ ?>
