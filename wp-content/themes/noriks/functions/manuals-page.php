@@ -159,6 +159,18 @@ function noriks_manuals_list() {
             'title' => 'NORIKS WineCooler — chladič vína s nalievačom',
             'sub'   => 'Tyčinka z nehrdzavejúcej ocele, ktorá chladí fľašu zvnútra a nalieva bez kvapkania.',
         ),
+        array(
+            'file'  => 'noriks-shiftclog.pdf',
+            'sku'   => 'NORIKS-CLOGS',
+            'title' => 'NORIKS ShiftClog — pracovné šľapky s mäkkou podrážkou',
+            'sub'   => 'Hrubá mäkká podrážka, odpruženie päty a protišmykový dezén na celý deň.',
+        ),
+        array(
+            'file'  => 'noriks-shapeshorts.pdf',
+            'sku'   => 'NORIKS-SHORTS-2',
+            'title' => 'NORIKS ShapeShorts — pánske kompresné šortky s vysokým pásom',
+            'sub'   => 'Cielená kompresia v páse a na bruchu, vysoký pás so spevneniami, bezšvová látka.',
+        ),
     );
 }
 

@@ -1060,6 +1060,8 @@ $is_mixed_bundle = has_term( array( 'sady','orto-starter','orto-majica-bokserica
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — vankúš na celé telo v tvare písmena S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — fľaša na vodíkovú vodu s PEM elektrolýzou' ),
         'winecooler' => array( 'noriks-winecooler.pdf', 'NORIKS WineCooler — chladič vína s nalievačom' ),
+        'shiftclog' => array( 'noriks-shiftclog.pdf', 'NORIKS ShiftClog — pracovné šľapky s mäkkou podrážkou' ),
+        'shapeshorts' => array( 'noriks-shapeshorts.pdf', 'NORIKS ShapeShorts — pánske kompresné šortky s vysokým pásom' ),
     );
     $noriks_manual = null;
     if ( function_exists('noriks_is_type') ) {
