@@ -1838,7 +1838,7 @@ $shiftclog_faq = array(
   array('questioon' => 'Ako ich čistiť?',
     'answer'    => 'Jednoducho ich utrite vlhkou handričkou alebo opláchnite vodou. Rýchlo schnú a ľahko sa udržiavajú čisté.'),
   array('questioon' => 'Aké farby sú k dispozícii?',
-    'answer'    => 'Čierna, béžová a krémová. Môžete si objednať aj viac párov v rôznych farbách.'),
+    'answer'    => 'Čierna a béžová. Môžete si objednať aj viac párov v rôznych farbách.'),
   array('questioon' => 'Môžem ich vrátiť alebo vymeniť?',
     'answer'    => 'Áno. Máte 30 dní na vrátenie peňazí. Doprava je zadarmo pri objednávkach nad 70 € a platíte na dobierku, keď balík príde.'),
 );

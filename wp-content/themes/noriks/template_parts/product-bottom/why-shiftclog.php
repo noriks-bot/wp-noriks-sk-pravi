@@ -23,18 +23,18 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Vyrobené na celý deň na nohách</h2>
 <p>Na rozdiel od tuhých topánok s tvrdou podrážkou NORIKS ShiftClog <strong>kopírujú prirodzený pohyb chodidla</strong>. Hrubá mäkká podrážka tlmí krok, široká špička dáva prstom miesto a podrážka vás drží v bezpečí.</p>
-<p>✔ Mäkká podrážka a tlmenie päty<br>✔ Stačí vkĺznuť – bez šnúrok<br>✔ Čierna, béžová a krémová, veľkosti 36–47</p>
+<p>✔ Mäkká podrážka a tlmenie päty<br>✔ Stačí vkĺznuť – bez šnúrok<br>✔ Čierna a béžová, veľkosti 36–47</p>
 <p class="fis-exp-author"><strong>Pozrite sa zblízka</strong><br>Podrážka, pružnosť a farby.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Mäkká podrážka</div><div class="fis-exp-role">Tlmenie päty</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Pružné</div><div class="fis-exp-role">Idú s každým krokom</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Tri farby</div><div class="fis-exp-role">Čierna, béžová a krémová</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors-crna-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Dve farby</div><div class="fis-exp-role">Čierna a béžová</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Kde ich nosiť</p><h2 class="fis-h2 fis-center">V kuchyni, na mokrej podlahe aj v záhrade</h2><div class="fis-thermo-grid">
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Celá zmena v kuchyni</div></div>
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Isto na mokrej podlahe</div></div>
-<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Doma aj v záhrade</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Doma aj v záhrade</div></div>
 </div></div></section>
 
 <section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Detaily, ktoré robia rozdiel</h2><div class="fis-upg-grid">
@@ -46,7 +46,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Vyčistíte ich za minútu</h2><p>Opláchnite ich pod vodou alebo utrite vlhkou handrou – a sú pripravené na ďalšiu zmenu.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">VÝHODNÝ NÁKUP</p><h2 class="fis-h2">Jeden pár do práce, jeden domov, jeden do záhrady</h2><p>Jeden pár stojí <span data-price="1">47,99 €</span>. V balíku 3 párov zaplatíte <span data-price="3">101,97 €</span>, teda iba <span data-price="3-unit">33,99 €</span> za pár. S 30 dňami na vrátenie peňazí alebo výmenu veľkosti.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para-crna-bez.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">VÝHODNÝ NÁKUP</p><h2 class="fis-h2">Jeden pár do práce, jeden domov, jeden do záhrady</h2><p>Jeden pár stojí <span data-price="1">47,99 €</span>. V balíku 3 párov zaplatíte <span data-price="3">101,97 €</span>, teda iba <span data-price="3-unit">33,99 €</span> za pár. S 30 dňami na vrátenie peňazí alebo výmenu veľkosti.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
