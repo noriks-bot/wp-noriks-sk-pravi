@@ -23,7 +23,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Vyrobené na celý deň na nohách</h2>
 <p>Na rozdiel od tuhých topánok s tvrdou podrážkou NORIKS ShiftClog <strong>kopírujú prirodzený pohyb chodidla</strong>. Hrubá mäkká podrážka tlmí krok, široká špička dáva prstom miesto a podrážka vás drží v bezpečí.</p>
-<p>✔ Mäkká podrážka a tlmenie päty<br>✔ Stačí vkĺznuť – bez šnúrok<br>✔ Čierna a béžová, veľkosti 36–47</p>
+<p>✔ Mäkká podrážka a tlmenie päty<br>✔ Stačí vkĺznuť – bez šnúrok<br>✔ Čierna a béžová, veľkosti 36–46</p>
 <p class="fis-exp-author"><strong>Pozrite sa zblízka</strong><br>Podrážka, pružnosť a farby.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Mäkká podrážka</div><div class="fis-exp-role">Tlmenie päty</div></div></div>
