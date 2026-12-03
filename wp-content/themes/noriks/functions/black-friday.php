@@ -12,6 +12,7 @@
  *   /cyber-monday-basics/  Cyber Monday: majice in bokserice              (vijola)
  *   /black-friday-combo/   3x KOMPSFIT (po barvah) + 3 enojne majice, ena cena za kos (limeta)
  *   /cyber-monday-combo/   isto za Cyber Monday                          (cian)
+ *   /christmas…/ in /xmas…/  bozicne kopije vseh BF in CM strani (3. 12. 2026), glej noriks_bf_bozic()
  *
  * Po vzoru fitocanin.com/pages/black-friday-2026: temen hero, tekoci trak, kartice
  * z redno ceno, BF popustom in koncno ceno. Cen NE spreminjamo — stran prikaze
@@ -28,7 +29,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 const NORIKS_BF_NAJVEC = 30;   // najvec kartic v enem razdelku
 
-/** Pristajalne strani: slug => (naslov strani, tip vsebine, slog, dogodek bf = Black Friday / cm = Cyber Monday). */
+/** Pristajalne strani: slug => (naslov strani, tip vsebine, slog, dogodek bf = Black Friday / cm = Cyber Monday / bo = bozicna akcija). */
 function noriks_bf_strani() {
     return array(
         'black-friday'        => array( 'naslov' => 'Black Friday',        'tip' => 'vse',       'slog' => 'oranzna', 'dogodek' => 'bf' ),
@@ -42,6 +43,18 @@ function noriks_bf_strani() {
         // 24. 11. 2026: 3x KOMPSFIT (bela, siva, crna) + 3 enojne majice (bela, siva, modra), vse po ceni za kos strani tees
         'black-friday-combo'  => array( 'naslov' => 'Black Friday Combo',  'tip' => 'kombo',     'slog' => 'limeta',  'dogodek' => 'bf' ),
         'cyber-monday-combo'  => array( 'naslov' => 'Cyber Monday Combo',  'tip' => 'kombo',     'slog' => 'cian',    'dogodek' => 'cm' ),
+        // Bozicne strani (3. 12. 2026): kopije BF in CM strani — ista ponudba, cene in kosarica, drugi napisi in videz (dogodek bo).
+        // christmas* = kopije black-friday*, xmas* = kopije cyber-monday*.
+        'christmas'         => array( 'naslov' => 'Vianočná akcia', 'tip' => 'vse', 'slog' => 'jelka', 'dogodek' => 'bo' ),
+        'christmas-basics'  => array( 'naslov' => 'Vianočná akcia Basics', 'tip' => 'basics', 'slog' => 'bordo', 'dogodek' => 'bo' ),
+        'christmas-shirts'  => array( 'naslov' => 'Vianočná akcia Shirts', 'tip' => 'majice', 'slog' => 'noc', 'dogodek' => 'bo' ),
+        'christmas-boxers'  => array( 'naslov' => 'Vianočná akcia Boxers', 'tip' => 'bokserice', 'slog' => 'sneg', 'dogodek' => 'bo' ),
+        'christmas-top9'    => array( 'naslov' => 'Vianočná akcia Top 9', 'tip' => 'top9', 'slog' => 'bordo', 'dogodek' => 'bo' ),
+        'christmas-tees'    => array( 'naslov' => 'Vianočná akcia Tees', 'tip' => 'enojne', 'slog' => 'jelka', 'dogodek' => 'bo' ),
+        'christmas-combo'   => array( 'naslov' => 'Vianočná akcia Combo', 'tip' => 'kombo', 'slog' => 'noc', 'dogodek' => 'bo' ),
+        'xmas'              => array( 'naslov' => 'Vianočná akcia', 'tip' => 'novi', 'slog' => 'sneg', 'dogodek' => 'bo' ),
+        'xmas-basics'       => array( 'naslov' => 'Vianočná akcia Basics', 'tip' => 'oblacila', 'slog' => 'jelka', 'dogodek' => 'bo' ),
+        'xmas-combo'        => array( 'naslov' => 'Vianočná akcia Combo', 'tip' => 'kombo', 'slog' => 'bordo', 'dogodek' => 'bo' ),
     );
 }
 
@@ -96,6 +109,30 @@ function noriks_bf_l() {
         'sub_ob'     => 'Tričká za akciové ceny – na jednom mieste.',
         'sub_kos'    => 'Všetky tričká po {C} za kus – farby a veľkosti kombinujte ľubovoľne.',
         'kos_b'      => 'PO {C}',
+    );
+}
+
+/**
+ * Bozicna besedila tega trga (strani z dogodkom bo) — prekrijejo istoimenska besedila iz noriks_bf_l().
+ * o1/o2 = besedi v okvirju, ime = nadnaslovi in trak. {P} = najvecji popust.
+ */
+function noriks_bf_bozic() {
+    return array(
+        'o1'         => 'VIANOČNÁ',
+        'o2'         => 'AKCIA',
+        'ime'        => 'VIANOČNÁ AKCIA',
+        'h1'         => 'VIANOČNÉ DARČEKY AŽ O {P} LACNEJŠIE!',
+        'sub'        => 'Naše najpredávanejšie produkty za vianočné ceny – potešte svojich blízkych.',
+        'gumb_hero'  => 'POZRIEŤ DARČEKY',
+        'trak_p'     => 'AŽ O {P} LACNEJŠIE',
+        'sek_a'      => 'NAJLEPŠIE DARČEKY',
+        'sek_b'      => 'PRE VAŠICH BLÍZKYCH',
+        'popust'     => 'Zľava:',
+        'sub2'       => 'Tričká a pracovné ponožky za vianočné ceny – na jednom mieste.',
+        'sub_maj'    => 'Tričká za vianočné ceny – vyberte si veľkosť a objednajte.',
+        'sub_box'    => 'Boxerky za vianočné ceny – vyberte si veľkosť a objednajte.',
+        'sub_top'    => 'Deväť najpredávanejších produktov za vianočné ceny.',
+        'sub_ob'     => 'Tričká za vianočné ceny – na jednom mieste.',
     );
 }
 
@@ -233,7 +270,8 @@ function noriks_bf_cart_item_data( $data, $product_id, $variation_id ) {
     $slug = noriks_bf_trenutna_stran();
     if ( $slug === '' ) { return $data; }
     $strani = noriks_bf_strani();
-    $data['_noriks_bf']       = ( isset( $strani[ $slug ]['dogodek'] ) && $strani[ $slug ]['dogodek'] === 'cm' ) ? 'cyber monday' : 'black friday';
+    $dog = isset( $strani[ $slug ]['dogodek'] ) ? $strani[ $slug ]['dogodek'] : 'bf';
+    $data['_noriks_bf']       = $dog === 'bo' ? 'christmas' : ( $dog === 'cm' ? 'cyber monday' : 'black friday' );
     $data['_noriks_bf_stran'] = $slug;
     if ( isset( $data['_orto_bundle_unit_price'] ) ) {
         // izbirnik paketov: vticnik orto-product ceno vrstice bere iz teh dveh polj
