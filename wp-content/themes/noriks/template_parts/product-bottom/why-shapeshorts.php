@@ -24,12 +24,12 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Kompresia tam, kde treba</h2>
 <p>Vysoký elastický pás s výstužami drží brucho a pás a strih <strong>dvíha zadok a dáva oporu stehnám</strong>. Oblečenie padne rovnejšie a vy vyzeráte upravenejšie – bez nepríjemného sťahovania.</p>
-<p>✔ Plochšie brucho a upravenejší pás<br>✔ Otvor vpredu<br>✔ Čierna a biela, 5 veľkostí</p>
-<p class="fis-exp-author"><strong>Pozrite sa zblízka</strong><br>Strih, pás a farby.</p></div>
+<p>✔ Plochšie brucho a upravenejší pás<br>✔ Otvor vpredu<br>✔ Čierna farba, 7 veľkostí: S až 4XL</p>
+<p class="fis-exp-author"><strong>Pozrite sa zblízka</strong><br>Strih, pás a látka.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Vysoký pás</div><div class="fis-exp-role">Výstuže, neroluje sa</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Elastická látka</div><div class="fis-exp-role">Ide s každým pohybom</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Čierna a biela</div><div class="fis-exp-role">Pod tmavé aj svetlé oblečenie</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Čierna farba</div><div class="fis-exp-role">Pod oblečením ich nevidno</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Ku každému oblečeniu</p><h2 class="fis-h2 fis-center">Pod polokošeľu, v kancelárii aj v obleku</h2><div class="fis-thermo-grid">
@@ -45,9 +45,9 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 <div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Otvor vpredu</div><p class="fis-upg-text">Praktické počas celého dňa.</p></div>
 </div></div></section>
 
-<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Jednoduchá starostlivosť</h2><p>Perte ich v práčke v studenej vode, bez bielidla a aviváže. Sušte ich na vzduchu – látka si tak dlhšie udrží kompresiu.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Jednoduchá starostlivosť</h2><p>Perte ich v práčke v studenej vode, bez bielidla a aviváže. Sušte ich na vzduchu – látka si tak dlhšie udrží kompresiu.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">VÝHODNÝ NÁKUP</p><h2 class="fis-h2">Dvoje čierne a jedny biele</h2><p>Jedny šortky stoja <span data-price="1">29,99 €</span>. V balíku 3 kusov zaplatíte <span data-price="3">62,97 €</span>, teda iba <span data-price="3-unit">20,99 €</span> za kus. S 30 dňami na vrátenie peňazí alebo výmenu veľkosti.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div><div class="fis-row2-copy"><p class="fis-eyebrow">VÝHODNÝ NÁKUP</p><h2 class="fis-h2">Tri kusy za nižšiu cenu</h2><p>Jedny šortky stoja <span data-price="1">29,99 €</span>. V balíku 3 kusov zaplatíte <span data-price="3">62,97 €</span>, teda iba <span data-price="3-unit">20,99 €</span> za kus. S 30 dňami na vrátenie peňazí alebo výmenu veľkosti.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
