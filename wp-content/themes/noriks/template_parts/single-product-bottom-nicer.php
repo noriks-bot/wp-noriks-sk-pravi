@@ -68,6 +68,10 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-leash' );
     } elseif ( noriks_is_type( 'kneesleeve' ) ) {
         get_template_part( 'template_parts/product-bottom/why-kneesleeve' );
+    } elseif ( noriks_is_type( 'grandpa' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-grandpa' );
+    } elseif ( noriks_is_type( 'straw' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-straw' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     }
@@ -346,7 +350,7 @@ if (  has_term( array( 'tricka',  'orto-tricka', 'orto-majica-darila' ), 'produc
       <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
       <h1 style="color:black;     margin-bottom: 4px;">
           
-          <?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Nie ste jediné, kto má dosť ramienok zarezávajúcich sa do pliec.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Nie ste jediní, kto potrebuje pracovné nohavice, ktoré vydržia celý deň.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Nie ste jediní, koho už nebaví drhnúť pripálené jedlo a každé dva roky kupovať novú panvicu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Nie ste jediné, kto hľadá body, ktoré pod oblečením nevidno.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Nie ste jediní, komu mobil spadol, zostal na stole alebo zmizol v dave.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Nie ste jediní, kto chce na tréningu viac stability v kolenách.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nie ste jediný, komu košeľa a tričko sedia zle kvôli bruchu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nie ste jediní, koho po dlhej zmene pália chodidlá.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nie ste jediná, kto hľadá hladkú líniu pod oblečením.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nie ste jediný, komu sa chodidlá po celej zmene v pracovných čižmách nevedia dočkať oddychu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nie ste jediný, koho po celej zmene na nohách pália chodidlá.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>
+          <?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Nie ste jediné, kto má dosť ramienok zarezávajúcich sa do pliec.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Nie ste jediní, kto potrebuje pracovné nohavice, ktoré vydržia celý deň.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Nie ste jediní, koho už nebaví drhnúť pripálené jedlo a každé dva roky kupovať novú panvicu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Nie ste jediné, kto hľadá body, ktoré pod oblečením nevidno.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('grandpa') ): ?>Nie ste jediní, komu je na svahu zima – a kto má rád dobrý žart.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('straw') ): ?>Nie ste jediní, kto nevie, čo by pil, keď z kohútika prestane tiecť čistá voda.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Nie ste jediní, komu mobil spadol, zostal na stole alebo zmizol v dave.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Nie ste jediní, kto chce na tréningu viac stability v kolenách.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nie ste jediný, komu košeľa a tričko sedia zle kvôli bruchu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nie ste jediní, koho po dlhej zmene pália chodidlá.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nie ste jediná, kto hľadá hladkú líniu pod oblečením.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nie ste jediný, komu sa chodidlá po celej zmene v pracovných čižmách nevedia dočkať oddychu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nie ste jediný, koho po celej zmene na nohách pália chodidlá.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>
           
           
           
@@ -418,7 +422,7 @@ if (  has_term( array( 'tricka',  'orto-tricka', 'orto-majica-darila' ), 'produc
           
           
           </h1>
-    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Tisíce žien už nosia tielko NORIKS Comfort – zabudovaná podprsenka bez kostíc, široké mäkké ramienka a žiadne línie podprsenky.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Tisíce majstrov už nosia NORIKS UtilityPants – pružné v 4 smeroch, vodeodolné a s 10 vreckami na celý pracovný deň.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Tisíce zákazníkov už varia na panvici NORIKS PureTitan – 100 % čistý titán bez povlaku, kovaný povrch, na ktorom sa jedlo nelepí.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Tisíce zákazníčok už nosia NORIKS ShapeBody pod bežným oblečením.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Tisíce zákazníkov už nosia NORIKS Leash – mobil zostáva spojený s vami, v meste, na koncerte aj na vode.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Tisíce športovcov už trénujú v návlekoch NORIKS KneeSleeve – cielená kompresia, protišmykový silikón a priedušný úplet.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Tisíce mužov už nosí NORIKS ShapeShorts – kompresné šortky s vysokým pásom pre plochšie brucho pod oblečením.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Tisíce zákazníkov už nosia šľapky NORIKS ShiftClog – ľahké, s mäkkou podrážkou a širokou prednou časťou.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Tisíce žien už nosia NORIKS Slim – tvarujúcu bielizeň, ktorá vyhladí líniu a zostáva na mieste.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Tisíce robotníkov už pracujú v ponožkách NORIKS Tradesman – mäkký vankúšik, zosilnená päta a pásik pod klenbou.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Tisíce majstrov už pracujú v ponožkách NORIKS SlabProof – zónové polstrovanie tam, kde krok udiera najsilnejšie, zosilnená päta a prsty a suché chodidlá celú zmenu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Tisíce ľudí už používa NORIKS NeckRelax na menšiu bolesť a napätie v krku – trakcia, vibrácie a teplo v jednom prístroji.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Tisíce ľudí už nosí korektor NORIKS na menšiu bolesť a rovnejšie postavenie palca – doma, pri telke alebo počas spánku.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Tisíce ľudí už nosí ortopedický pás NORIKS na menšiu bolesť a stabilnejší chrbát – v práci, pri dvíhaní a dlhom sedení.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Tisíce mužov už nosí kompresné ponožky NORIKS pre ľahšie a menej unavené nohy – v práci, na cestách aj pri tréningu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Tisíce mužov už nosí boxerky NORIKS – pohodlie, ktoré vydrží celý deň.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Tisíce žien už používajú HERS silikónové kolagénové pásiky pre hladšiu, pevnejšiu a mladšie vyzerajúcu pleť.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Tisíce mužov už nosia absorpčné boxerky NORIKS pre suchosť a sebavedomie – bez vložiek a plienok.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Tisíce mužov už nosia kompresné tričko NORIKS pre vyhladené brucho, lepšie držanie tela a viac sebavedomia.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Tisíce zákazníkov už používajú ortopedický vankúš NORIKS ErgoSit na sedenie bez bolesti kostrče, chrbta a bokov – v aute, v kancelárii aj doma.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Tisíce rodičov už vymenili obyčajný vankúš za NORIKS KidsNest – tichšie noci, dýchanie nosom a spánok, ktorý skutočne regeneruje.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Tisíce ľudí už chladí víno s NORIKS WineCooler – tyčinkou z nehrdzavejúcej ocele s nalievačom, bez vedierka s ľadom a bez rozriedeného vína.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Tisíce žien už nosia tielko NORIKS Comfort – zabudovaná podprsenka bez kostíc, široké mäkké ramienka a žiadne línie podprsenky.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Tisíce majstrov už nosia NORIKS UtilityPants – pružné v 4 smeroch, vodeodolné a s 10 vreckami na celý pracovný deň.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Tisíce zákazníkov už varia na panvici NORIKS PureTitan – 100 % čistý titán bez povlaku, kovaný povrch, na ktorom sa jedlo nelepí.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Tisíce zákazníčok už nosia NORIKS ShapeBody pod bežným oblečením.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('grandpa') ): ?>Tisíce lyžiarov už nosia kuklu NORIKS Grandpa – flís zvnútra, žiadne rosenie okuliarov a tvár, za ktorou sa každý obzrie dvakrát.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('straw') ): ?>Tisíce rodín už majú filtračnú slamku NORIKS v zásuvke, aute aj ruksaku – filtruje do 0,01 mikrónu, bez elektriny a bez dátumu exspirácie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Tisíce zákazníkov už nosia NORIKS Leash – mobil zostáva spojený s vami, v meste, na koncerte aj na vode.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Tisíce športovcov už trénujú v návlekoch NORIKS KneeSleeve – cielená kompresia, protišmykový silikón a priedušný úplet.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Tisíce mužov už nosí NORIKS ShapeShorts – kompresné šortky s vysokým pásom pre plochšie brucho pod oblečením.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Tisíce zákazníkov už nosia šľapky NORIKS ShiftClog – ľahké, s mäkkou podrážkou a širokou prednou časťou.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Tisíce žien už nosia NORIKS Slim – tvarujúcu bielizeň, ktorá vyhladí líniu a zostáva na mieste.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Tisíce robotníkov už pracujú v ponožkách NORIKS Tradesman – mäkký vankúšik, zosilnená päta a pásik pod klenbou.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Tisíce majstrov už pracujú v ponožkách NORIKS SlabProof – zónové polstrovanie tam, kde krok udiera najsilnejšie, zosilnená päta a prsty a suché chodidlá celú zmenu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Tisíce ľudí už používa NORIKS NeckRelax na menšiu bolesť a napätie v krku – trakcia, vibrácie a teplo v jednom prístroji.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Tisíce ľudí už nosí korektor NORIKS na menšiu bolesť a rovnejšie postavenie palca – doma, pri telke alebo počas spánku.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Tisíce ľudí už nosí ortopedický pás NORIKS na menšiu bolesť a stabilnejší chrbát – v práci, pri dvíhaní a dlhom sedení.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Tisíce mužov už nosí kompresné ponožky NORIKS pre ľahšie a menej unavené nohy – v práci, na cestách aj pri tréningu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Tisíce mužov už nosí boxerky NORIKS – pohodlie, ktoré vydrží celý deň.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Tisíce žien už používajú HERS silikónové kolagénové pásiky pre hladšiu, pevnejšiu a mladšie vyzerajúcu pleť.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Tisíce mužov už nosia absorpčné boxerky NORIKS pre suchosť a sebavedomie – bez vložiek a plienok.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Tisíce mužov už nosia kompresné tričko NORIKS pre vyhladené brucho, lepšie držanie tela a viac sebavedomia.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Tisíce zákazníkov už používajú ortopedický vankúš NORIKS ErgoSit na sedenie bez bolesti kostrče, chrbta a bokov – v aute, v kancelárii aj doma.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Tisíce rodičov už vymenili obyčajný vankúš za NORIKS KidsNest – tichšie noci, dýchanie nosom a spánok, ktorý skutočne regeneruje.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Tisíce ľudí už chladí víno s NORIKS WineCooler – tyčinkou z nehrdzavejúcej ocele s nalievačom, bez vedierka s ľadom a bez rozriedeného vína.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
     </div>
   </section>
   </div>
@@ -534,6 +538,8 @@ if (  has_term( array( 'tricka',  'orto-tricka', 'orto-majica-darila' ), 'produc
   if ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) { $rv_fallback_title = 'NORIKS ShapeBody | Tvarujúce body'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('leash') ) { $rv_fallback_title = 'NORIKS Leash | Navíjacia bezpečnostná šnúrka na mobil s oceľovým lankom'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) { $rv_fallback_title = 'NORIKS KneeSleeve | Kompresné návleky na kolená a nohy (pár)'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('grandpa') ) { $rv_fallback_title = 'NORIKS Grandpa | lyžiarska kukla s realistickou tvárou'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('straw') ) { $rv_fallback_title = 'NORIKS AquaStraw | Filtračná slamka na vodu pre prípad núdze s filtračnou súpravou'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim tvarujúce nohavičky'; }
 
   // Include review pools (own pool per product group)
@@ -573,6 +579,10 @@ if ( function_exists('noriks_is_type') && noriks_is_type('snug') ) {
     include get_stylesheet_directory() . '/auto_reviews/SK_leash.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) {
     include get_stylesheet_directory() . '/auto_reviews/SK_kneesleeve.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('grandpa') ) {
+    include get_stylesheet_directory() . '/auto_reviews/SK_grandpa.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('straw') ) {
+    include get_stylesheet_directory() . '/auto_reviews/SK_straw.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/SK_slim.php';
 } else
@@ -1013,6 +1023,8 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
         noriks_is_type('puretitan') ||
         noriks_is_type('gordura') ||
         noriks_is_type('leash') ||
+        noriks_is_type('grandpa') ||
+        noriks_is_type('straw') ||
         noriks_is_type('kneesleeve') ||
         noriks_is_type('slim')
   );
@@ -1029,7 +1041,7 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
     // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('tank') || noriks_is_type('utilitypants') || noriks_is_type('puretitan') || noriks_is_type('gordura') || noriks_is_type('leash') || noriks_is_type('kneesleeve') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('tank') || noriks_is_type('utilitypants') || noriks_is_type('puretitan') || noriks_is_type('gordura') || noriks_is_type('leash') || noriks_is_type('kneesleeve') || noriks_is_type('grandpa') || noriks_is_type('straw') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1919,6 +1931,44 @@ $p6_gordura_faq = array(
     'answer'    => 'Máte <strong>30 dní na vrátenie</strong>. Doprava je zadarmo nad 70 € a platíte na dobierku – až keď vám balík dorazí.'),
 );
 
+$is_p6_grandpa = ( function_exists('noriks_is_type') && noriks_is_type('grandpa') );
+$p6_grandpa_faq = array(
+  array('questioon' => 'Zmestí sa kukla pod prilbu a okuliare?',
+    'answer'    => 'Áno. Látka je tenká a pružná v 4 smeroch, takže pod každou lyžiarskou prilbou aj za každými okuliarmi leží naplocho a nekrčí sa.'),
+  array('questioon' => 'Je naozaj teplá, alebo je to len žart?',
+    'answer'    => 'Je veľmi teplá. Má flísovú podšívku, neprefúkne ju vietor a zakrýva hlavu, tvár aj krk. V prvom rade je to skutočná lyžiarska kukla a až potom žart.'),
+  array('questioon' => 'Budú sa mi rosiť okuliare?',
+    'answer'    => 'Nie. Látka je priedušná a odvádza vlhkosť, takže dych uniká von, namiesto toho, aby stúpal do okuliarov.'),
+  array('questioon' => 'Môžem ju prať?',
+    'answer'    => 'Áno. Tvár je do látky vtlačená sublimáciou, nie natlačená na povrch, takže nepraská a neodlupuje sa. Perte ju v práčke na studenom programe.'),
+  array('questioon' => 'Akú veľkosť potrebujem?',
+    'answer'    => 'Kukla má jednu veľkosť a je pružná v 4 smeroch – sedí dospelým hlavám od S po XL a zakrýva aj krk.'),
+  array('questioon' => 'Aké tváre sú v ponuke?',
+    'answer'    => 'Tri hyperrealistické tváre: Dedo Gordon, Fúzatý Manny a Bezzubý Gary. Tvár si vyberiete v ponuke nad tlačidlom na objednanie.'),
+  array('questioon' => 'Čo ak mi nebude vyhovovať?',
+    'answer'    => 'Na vrátenie peňazí máte 30 dní. Doprava je zadarmo pri objednávkach nad 70 € a platíte na dobierku – až keď balík príde.'),
+);
+
+$is_p6_straw = ( function_exists('noriks_is_type') && noriks_is_type('straw') );
+$p6_straw_faq = array(
+  array('questioon' => 'Môžem ju používať každý deň, alebo len v núdzi?',
+    'answer'    => 'Oboje. Je vyrobená tak, aby roky ležala v zásuvke a fungovala v deň, keď ju budete potrebovať, no môžete ju používať aj pri kempovaní, na turistike alebo ako zálohu. Odstraňuje baktérie, prvoky a mikroplasty, takže v bežné dni nie je náhradou upravenej vody z kohútika.'),
+  array('questioon' => 'Odstraňuje vírusy, chemikálie alebo ťažké kovy?',
+    'answer'    => 'Nie. Žiadna slamka s dutými vláknami ich neodstraňuje. Proti vírusom ju kombinujte s tabletami na úpravu vody alebo s UV, proti chemikáliám s filtrom s aktívnym uhlím alebo reverznou osmózou.'),
+  array('questioon' => 'Koľko vody dokáže prefiltrovať?',
+    'answer'    => 'Jedna slamka prefiltruje až 6 800 litrov – to je približne 3,8 litra denne počas piatich rokov.'),
+  array('questioon' => 'Čo je v balení?',
+    'answer'    => 'Filtračná slamka a filtračná súprava: vak na vodu, hadička a preplachovacia striekačka.'),
+  array('questioon' => 'Ako sa súprava používa?',
+    'answer'    => 'Naplňte vak vodou, naskrutkujte slamku a zaveste ho. Hadičku nasaďte na náustok a nasmerujte ju do hrnca alebo fľaše – čistá voda tečie sama. Keď prietok spomalí, prepláchnite filter cez náustok striekačkou s čistou vodou.'),
+  array('questioon' => 'Má dátum exspirácie?',
+    'answer'    => 'Nemá, ak je uložená suchá a chránená pred mrazom. Funguje bez batérií a chemikálií, čisto mechanicky.'),
+  array('questioon' => 'Dá sa nasadiť na fľašu?',
+    'answer'    => 'Áno, závitový uzáver pasuje na väčšinu štandardných plastových fliaš.'),
+  array('questioon' => 'Čo ak nebudem spokojný?',
+    'answer'    => 'Na vrátenie peňazí máte 30 dní. Doprava je zadarmo nad 70 € a platíte na dobierku.'),
+);
+
 $is_p6_leash = ( function_exists('noriks_is_type') && noriks_is_type('leash') );
 $p6_leash_faq = array(
   array('questioon' => 'Môže zlodej lanko jednoducho prerezať?',
@@ -2204,7 +2254,7 @@ $mamabelt_faq = array(
     'answer'    => 'Máte 30 dní na vrátenie peňazí. Doprava je zadarmo pri objednávke nad 70 € a platíte na dobierku, keď príde balík.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_utilitypants, $p6_utilitypants_faq, $is_p6_puretitan, $p6_puretitan_faq, $is_p6_gordura, $p6_gordura_faq, $is_p6_leash, $p6_leash_faq, $is_p6_kneesleeve, $p6_kneesleeve_faq, $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_faq, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_jastuk_faq, $jastuk_faq, $is_kidsnest_faq, $kidsnest_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_utilitypants, $p6_utilitypants_faq, $is_p6_puretitan, $p6_puretitan_faq, $is_p6_gordura, $p6_gordura_faq, $is_p6_leash, $p6_leash_faq, $is_p6_grandpa, $p6_grandpa_faq, $is_p6_straw, $p6_straw_faq, $is_p6_kneesleeve, $p6_kneesleeve_faq, $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_faq, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_jastuk_faq, $jastuk_faq, $is_kidsnest_faq, $kidsnest_faq, $is_kneefix_faq, $kneefix_faq ) {
   $t = (string) $title;
   $is_info = ( stripos( $t, 'produkt' ) !== false ) || ( stripos( $t, 'výrobk' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
@@ -2214,6 +2264,8 @@ $faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_ut
   if ( $is_p6_puretitan && $is_info ) { return $p6_puretitan_faq; }
   if ( $is_p6_gordura && $is_info ) { return $p6_gordura_faq; }
   if ( $is_p6_leash && $is_info ) { return $p6_leash_faq; }
+  if ( $is_p6_grandpa && $is_info ) { return $p6_grandpa_faq; }
+  if ( $is_p6_straw && $is_info ) { return $p6_straw_faq; }
   if ( $is_p6_kneesleeve && $is_info ) { return $p6_kneesleeve_faq; }
   if ( $is_shapeshorts && $is_info ) { return $shapeshorts_faq; }
   if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
