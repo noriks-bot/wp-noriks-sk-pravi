@@ -47,7 +47,7 @@ if ( $s1_cards ) {
 } else {
     $upsell_product_id = 250; // Crna majica (variable)
     $upsell_name       = 'Čierne tričká';
-    $upsell_qty_prices = array( 1 => 7.99, 3 => 19.99, 6 => 34.99 );
+    $upsell_qty_prices = array( 1 => 4.99, 3 => 12.99, 6 => 22.99 );
     $upsell_qty_names  = array( 1 => '1x Čierne tričko', 3 => '3x Čierne tričká', 6 => '6x Čiernych tričiek' );
     $upsell_qty_images = array(
         1 => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg',
