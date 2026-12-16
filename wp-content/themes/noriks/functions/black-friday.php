@@ -59,6 +59,10 @@ function noriks_bf_strani() {
         // christmas-boxers-packs = paketi bokseric, christmas-sets = kompleti majice + bokserice; oboje z bozicnim znizanjem kot ostale strani.
         'christmas-boxers-packs' => array( 'naslov' => 'Vianočná akcia Boxers Packs', 'tip' => 'bokserice-paketi', 'slog' => 'jelka', 'dogodek' => 'bo' ),
         'christmas-sets'    => array( 'naslov' => 'Vianočná akcia Sets', 'tip' => 'kompleti', 'slog' => 'bordo', 'dogodek' => 'bo' ),
+        // 16. 12. 2026 (Dejan): novoletna razprodaja majic — paketi majic, majice na kos po eni ceni ('kos'), majice + bokserice [novoletna 2026-12-16]
+        'new-year-shirts'   => array( 'naslov' => 'Novoročný výpredaj Shirts', 'tip' => 'majice', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
+        'new-year-tees'     => array( 'naslov' => 'Novoročný výpredaj Tees', 'tip' => 'enojne', 'slog' => 'zvezde', 'dogodek' => 'ny', 'kos' => 4.99 ),
+        'new-year-sets'     => array( 'naslov' => 'Novoročný výpredaj Sets', 'tip' => 'kompleti', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
         'xmas'              => array( 'naslov' => 'Vianočná akcia', 'tip' => 'novi', 'slog' => 'sneg', 'dogodek' => 'bo' ),
         'xmas-basics'       => array( 'naslov' => 'Vianočná akcia Basics', 'tip' => 'oblacila', 'slog' => 'jelka', 'dogodek' => 'bo' ),
         'xmas-combo'        => array( 'naslov' => 'Vianočná akcia Combo', 'tip' => 'kombo', 'slog' => 'bordo', 'dogodek' => 'bo' ),
@@ -144,6 +148,26 @@ function noriks_bf_bozic() {
         'sub_kom'    => 'Sady tričiek a boxeriek za vianočné ceny – vyberte si veľkosti a objednajte.',
         'sub_top'    => 'Deväť najpredávanejších produktov za vianočné ceny.',
         'sub_ob'     => 'Tričká za vianočné ceny – na jednom mieste.',
+    );
+}
+
+/**
+ * Novoletna besedila tega trga (strani z dogodkom ny) — prekrijejo bozicna besedila. [novoletna 2026-12-16]
+ */
+function noriks_bf_novoleto() {
+    return array(
+        'o1'         => 'NOVOROČNÝ',
+        'o2'         => 'VÝPREDAJ',
+        'ime'        => 'NOVOROČNÝ VÝPREDAJ',
+        'h1'         => 'NOVOROČNÝ VÝPREDAJ – AŽ O {P} LACNEJŠIE!',
+        'sub'        => 'Posledné ceny tohto roka – tričká a sady za najnižšie ceny.',
+        'gumb_hero'  => 'POZRIEŤ PONUKY',
+        'trak_p'     => 'AŽ O {P} LACNEJŠIE',
+        'sek_a'      => 'NAJLEPŠIE PONUKY',
+        'sek_b'      => 'NA NOVÝ ROK',
+        'sub_maj'    => 'Balenia tričiek za novoročné ceny – vyberte si veľkosť a objednajte.',
+        'sub_kom'    => 'Tričká a boxerky spolu za novoročné ceny – vyberte si veľkosti a objednajte.',
+        'sub_kos'    => 'Všetky tričká po {C} za kus – farby a veľkosti kombinujte ľubovoľne.',
     );
 }
 
@@ -248,6 +272,11 @@ function noriks_bf_cena_kolicina( $enota, $n ) {
 
 /** Cena za kos na strani enojnih majic (/black-friday-tees/), v valuti trga. */
 function noriks_bf_kos_cena() {
+    // stran z lastno ceno za kos ('kos' v noriks_bf_strani(), npr. new-year-tees): pri dodajanju velja stran iz zahteve, pri prikazu trenutna stran [novoletna 2026-12-16]
+    $strani = noriks_bf_strani();
+    $slug   = noriks_bf_trenutna_stran();
+    if ( $slug === '' && function_exists( 'is_page' ) && did_action( 'wp' ) ) { $st = noriks_bf_stran(); $slug = $st['slug']; }
+    if ( $slug !== '' && isset( $strani[ $slug ]['kos'] ) ) { return (float) $strani[ $slug ]['kos']; }
     return (float) apply_filters( 'noriks_bf_kos_cena', 6.99 );
 }
 
@@ -311,7 +340,7 @@ function noriks_bf_cart_item_data( $data, $product_id, $variation_id ) {
     if ( $slug === '' ) { return $data; }
     $strani = noriks_bf_strani();
     $dog = isset( $strani[ $slug ]['dogodek'] ) ? $strani[ $slug ]['dogodek'] : 'bf';
-    $data['_noriks_bf']       = $dog === 'bo' ? 'christmas' : ( $dog === 'cm' ? 'cyber monday' : 'black friday' );
+    $data['_noriks_bf']       = ( $dog === 'bo' || $dog === 'ny' ) ? 'christmas' : ( $dog === 'cm' ? 'cyber monday' : 'black friday' );
     $data['_noriks_bf_stran'] = $slug;
     if ( isset( $data['_orto_bundle_unit_price'] ) ) {
         // izbirnik paketov: vticnik orto-product ceno vrstice bere iz teh dveh polj
@@ -843,6 +872,8 @@ function noriks_bf_enojne() {
     }
     $ven = noriks_bf_uredi( $ven );
     // osmi izdelek (polna zadnja vrsta): SlabProof nogavice po Black Friday ceni kot na ostalih straneh
+    $st_ny = noriks_bf_stran();
+    if ( isset( $st_ny['dogodek'] ) && 'ny' === $st_ny['dogodek'] ) { return $ven; }   // novoletna stran: samo majice
     $sid = wc_get_product_id_by_sku( 'NORIKS-SLABPROOF' );
     $sk  = $sid ? noriks_bf_kartica( wc_get_product( $sid ) ) : null;
     if ( $sk ) { $sk['vrsta'] = -1; $ven[] = $sk; }
